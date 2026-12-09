@@ -42,17 +42,61 @@
 <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/></a>
 <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/></a>
 </p>
-<h2 align="left">About me:</h2>
-<h5 align="left">Turning ideas into code.</h5>
 
-Computer Science student who enjoys turning ideas into working software and understanding how real systems are built.<br><br>
-My projects usually start with a simple question: *can this idea be turned into something people can actually use?* That curiosity has led me to build applications like real-time communication platforms, AI-powered tools, and recommendation systems.<br><br>
-I enjoy working across the stack — from designing responsive interfaces to structuring backend APIs and handling data efficiently.<br><br>
-I care about writing code that is readable, maintainable, and scalable rather than just making something that works once.<br><br>
-Most of my development work happens with JavaScript ecosystems and Python, using tools such as React, Node.js, Express, MongoDB, MySQL, and modern web frameworks.<br><br>
-I like exploring how machine learning can be integrated into real products, which led me to work on projects like recommendation systems and AI-based applications.<br><br>
-Alongside development, I’ve also worked on research projects in areas like computer vision and deep learning, studying how different models perform in real-world scenarios.<br><br>
-I enjoy breaking down complex problems into smaller pieces and building structured solutions step by step.<br><br>
-Always open to connecting with developers, engineers, and teams working on interesting problems.<br><br>
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
+<h2 align="left">⚡ About Me — Beyond the Code</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Turning+Ideas+into+Engineering.;Building+Systems+That+Matter.;Exploring+Beyond+Conventional+Code.;Always+Learning.+Always+Evolving." alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE_ENGINEERING-58A6FF?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_GROWTH-2EA043?style=for-the-badge&labelColor=0D1117" />
+</p>
+
+<br>
+
+I'm a **Computer Science student and software developer** driven by curiosity, engineering principles, and the desire to build technology that serves a meaningful purpose.
+
+My interests lie at the intersection of **software engineering, scalable architectures, and artificial intelligence.** I enjoy understanding not only how technology works, but why it works, where it fails, and how it can be engineered better.
+
+I approach development as more than writing code — it's about transforming complex problems into intuitive, reliable, and thoughtfully designed systems.
+
+> **Technology is the medium. Problem-solving is the purpose.**
+
+<!-- ═══════════════ DEVELOPER PROFILE ═══════════════ -->
+
+<h2 align="left">◈ Developer Identity</h2>
+
+```typescript
+const developer = {
+    name: "Gautam Kumar",
+    role: "Software Developer & CS Student",
+    location: "India",
+
+    domains: [
+        "Full-Stack Development",
+        "Backend Engineering",
+        "Artificial Intelligence",
+        "Computer Vision"
+    ],
+
+    currentlyExploring: [
+        "Scalable System Architecture",
+        "Distributed Systems",
+        "Advanced Data Structures & Algorithms",
+        "Intelligent Software Applications"
+    ],
+
+    engineeringPrinciples: {
+        code: "Readable and maintainable",
+        architecture: "Modular and scalable",
+        design: "Intuitive and purposeful",
+        mindset: "Curiosity over assumptions"
+    },
+
+    mission: "Build technology that
+```
 <p><img align="center" src="https://streak-stats.demolab.com?user=bgautamkumar" alt="bgautamkumar" /></p>
